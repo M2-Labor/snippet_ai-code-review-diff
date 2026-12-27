@@ -8,9 +8,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from generated import slugify as slugify_generated
 from fixed import slugify as slugify_fixed
-
+from generated import slugify as slugify_generated
 
 TEST_CASES = [
     ("already-slugified", "already-slugified"),
@@ -28,7 +27,7 @@ def _check(fn, input_text, expected):
     try:
         result = fn(input_text)
         return result == expected, result
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 (captura como falha do teste)
         return False, f"ERRO: {e}"
 
 
