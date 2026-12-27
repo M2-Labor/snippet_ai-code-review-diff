@@ -4,6 +4,7 @@ Rodar: python tests.py
 """
 
 import sys
+from collections.abc import Callable
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -22,7 +23,7 @@ TEST_CASES = [
 ]
 
 
-def _check(fn, input_text, expected):
+def _check(fn: Callable[[str], str], input_text: str, expected: str) -> tuple[bool, str]:
     """Roda fn e retorna (ok, result). Captura exceções como falha."""
     try:
         result = fn(input_text)
@@ -31,7 +32,7 @@ def _check(fn, input_text, expected):
         return False, f"ERRO: {e}"
 
 
-def main():
+def main() -> int:
     INPUT_W, ESP_W, GEN_W, FIX_W = 26, 20, 25, 20
     header = (
         f"{'INPUT':<{INPUT_W}} | {'ESPERADO':<{ESP_W}} | "
