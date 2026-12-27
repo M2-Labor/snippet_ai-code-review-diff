@@ -1,5 +1,7 @@
 # ai-code-review-diff
 
+[![CI](https://github.com/M2-Labor/snippet_ai-code-review-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_ai-code-review-diff/actions/workflows/ci.yml)
+
 Compara código gerado por IA (com bugs) vs. versão corrigida, com testes que expõem cada bug.
 
 **Prova que eu reviso o código que a IA gera — não confio cegamente.**
