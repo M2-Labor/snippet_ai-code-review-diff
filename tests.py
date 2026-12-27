@@ -64,7 +64,8 @@ def main():
     print()
     print(f"generated.py: {gen_pass}/{total} passou ({100 * gen_pass // total}%)")
     print(f"fixed.py:     {fixed_pass}/{total} passou ({100 * fixed_pass // total}%)")
+    return 0 if fixed_pass == total else 1
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
