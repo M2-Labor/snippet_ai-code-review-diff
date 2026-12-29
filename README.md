@@ -27,7 +27,8 @@ e escrevi `tests.py` que expõe cada bug e valida a correção.
 ## Rodar
 
 ```bash
-python tests.py
+python run.py       # executa tests.py
+python tests.py     # equivalente
 ```
 
 Sem dependências externas (stdlib only). Não precisa de venv.
