@@ -6,6 +6,13 @@ Compara código gerado por IA (com bugs) vs. versão corrigida, com testes que e
 
 **Prova que eu reviso o código que a IA gera — não confio cegamente.**
 
+## Em 30 segundos
+
+- **Problema:** código gerado por IA parece correto mas carrega bugs sutis de borda.
+- **Decisão:** contrapor `generated.py` (com bugs) a `fixed.py` e escrever testes que expõem cada falha.
+- **Prova:** 3 bugs identificados, corrigidos e cobertos por testes que falham no gerado e passam no corrigido.
+- **Limitação:** diff didático e pequeno; não simula revisão de PR grande.
+
 ## Contexto
 
 Prompt usado (Cursor / Copilot / Manus — equivalente):
